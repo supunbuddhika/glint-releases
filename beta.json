@@ -1,0 +1,4 @@
+{
+  "release": "{\"app\":\"glint\",\"macos\":\"15.0\",\"notes\":\"First beta: record your screen, camera and sound, zoom and highlight, then trim, cut and zoom on your clicks in the editor.\",\"sha256\":\"506d32ff96124c577fd4518d02e727b59a868637c0ac4867255902c8bae28a78\",\"size\":1575155,\"url\":\"https://github.com/supunbuddhika/glint-releases/releases/download/v0.5.0/Glint-0.5.0.zip\",\"version\":\"0.5.0\"}",
+  "signature": "5cfcc9303914c902ba957afc94746631daa51c934c3e3092356300fa6ed2aea6476614c669c95ab93c421abb6d28d164049c5ce94e54bfc2fd90864631083e09"
+}
