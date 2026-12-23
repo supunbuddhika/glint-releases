@@ -1,6 +1,6 @@
 # Glint downloads
 
-Glint is a fast, lightweight screen recorder for macOS 15 and later. It is a beta.
+Glint is a fast, lightweight screen recorder for Macs with Apple silicon and macOS 15 or later. It is a beta.
 
 1. Download the `.dmg` from [Releases](https://github.com/supunbuddhika/glint-releases/releases), open it, and drag Glint into Applications.
 2. Open Glint. The first time, macOS says it cannot check the app: go to System Settings > Privacy & Security and press Open Anyway.
